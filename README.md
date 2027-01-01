@@ -1,31 +1,87 @@
-# Hi there, I'm Ashutosh Surothia 👋  <br>
-# 3.5+ Years Of Experience<br>
-# 🚀 Java Full Stack Developer | Backend Specialist | Problem Solver  <br>
+<p align="center">
+  <a href="https://surothia007.github.io/portfolio/">
+    <img src="./assets/hero.svg" alt="Ashutosh Surothia — Cybersecurity Engineer | AppSec | DevSecOps | Cloud Security" width="100%" />
+  </a>
+</p>
 
-# 💫 About Me:
-🔹 Modernization Expert: Upgraded legacy BFSI apps at EY & TCS with Spring Boot & Microservices, achieving 95%+ code coverage.  <br> 🔹 Workflow Optimizer: Reduced Git merge conflicts by 30%, saving teams 47% resolution time.  <br> 🔹 Backend & Frontend Skills: From REST APIs to responsive UIs I bridge both worlds.  <br>🔹 Hackathon Winner: 🏆 1st Prize at Pune Verse Hackathon for innovative solutions.  <br> 🔹 Internship Wins: Boosted backend efficiency by 20% at Tetra Pak; created drag-&-drop UI magic at Saras Dairy.  
+<p align="center">
+  <a href="https://surothia007.github.io/portfolio/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-AS.folio-F5A623?style=for-the-badge&logo=googlechrome&logoColor=1A1200" alt="Portfolio" />
+  </a>
+  <a href="https://linkedin.com/in/ashutosh-surothia">
+    <img src="https://img.shields.io/badge/LINKEDIN-ashutosh--surothia-171B3A?style=for-the-badge&logo=linkedin&logoColor=4ECDC4" alt="LinkedIn" />
+  </a>
+  <a href="mailto:surothia.ashutosh@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-surothia.ashutosh%40gmail.com-171B3A?style=for-the-badge&logo=gmail&logoColor=F5A623" alt="Email" />
+  </a>
+</p>
 
+### `// telemetry`
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ashutosh-surothia) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:iamashu619@gmail.com) 
-
-# 💻 Tech Stack:
- ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Apollo-GraphQL](https://img.shields.io/badge/-ApolloGraphQL-311C87?style=for-the-badge&logo=apollo-graphql) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![SonarLint](https://img.shields.io/badge/SonarLint-CB2029?style=for-the-badge&logo=SONARLINT&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=surothia007&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=surothia007&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=surothia007&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-### ✍️ Favorite Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+| Metric | Highlight |
+| :--- | :--- |
+| **`3+`** | Years securing financial services & insurance systems |
+| **`130+`** | REST APIs secured with JWT, IAM policies & encryption |
+| **`$300K/yr`** | Est. cloud savings by redesigning legacy modules (`-12%` usage) |
+| **`95%`** | Automated test coverage reached via mentoring & secure code reviews |
 
 ---
-[![](https://visitcount.itsvg.in/api?id=surothia007&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### `// stack.json` — Security Domain Matrix
 
+| Domain | Core Tools & Practices |
+| :--- | :--- |
+| **SIEM, Detection & IR** | Splunk · ArcSight · Cisco XDR · QRadar · Qualys · EDR/XDR · IDS/IPS · Vulnerability management · Alert triage |
+| **AppSec & Identity** | Secure design reviews · Secure SDLC · Secure code review · API security · Spring Security · RBAC · JWT · IAM · SAST · DAST · SCA |
+| **Cloud, IaC & Hardening** | Terraform · Ansible · Linux hardening · AWS · Azure · GCP · CI/CD |
+| **Engineering & AI Security** | Python · Java · Spring Boot · SQL · Automated testing · RAG & Vector DB isolation · PCI DSS · GDPR · HIPAA |
 
-<!---
-surothia007/surothia007 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+---
+
+### `// deploy.log` — Experience
+
+- **`main`** · **Cybersecurity Engineer** — *Ernst & Young (EY)* · Pune (`Jan 2026 — Present`)
+  - Identity-based retrieval & vector DB isolation for GenAI RAG pipelines under PCI DSS & GDPR (`+15%` efficiency, `-10%` latency).
+  - Multi-cloud microservice hardening across AWS, Azure & GCP with Terraform/Ansible (`-20%` deployment cycles).
+  - SIEM, EDR/XDR & IDS/IPS threat hunting plus Python containment playbooks in Cisco XDR; legacy redesign saving est. `$300K/yr`.
+- **`release/tcs`** · **Systems Engineer** — *Tata Consultancy Services (TCS)* · Pune (`May 2023 — Jan 2026`)
+  - Secured `130+` REST APIs with JWT, IAM & encryption; integrated SAST/DAST/SCA into CI/CD (`+25%` release efficiency, zero downtime).
+  - Risk-prioritized Qualys remediation (`-30%` save/load times), Splunk/ArcSight centralized audit logging, HIPAA/GDPR reviews for `20+` microservices, and Linux production RBAC.
+
+---
+
+### `// badges` — Certifications
+
+| Credential | Issuer | Verify |
+| :--- | :--- | :--- |
+| **Microsoft Certified: Cloud and AI Security Engineer Associate (SC-500, AZ-500)** | Microsoft · 2026 | [View credential ↗](https://learn.microsoft.com/api/credentials/share/en-in/ASHUTOSHSUROTHIA-7063/A622E97CB626B918?sharingId=9F73E5313B0D5AB7) |
+| **Microsoft Certified: Azure AI Cloud Developer Associate (AI-200)** | Microsoft · 2026 | [View credential ↗](https://learn.microsoft.com/api/credentials/share/en-in/ASHUTOSHSUROTHIA-7063/61374E36A73392A4?sharingId=9F73E5313B0D5AB7) |
+| **GitHub Copilot (GH-300)** | GitHub · 2026 | [View credential ↗](https://learn.microsoft.com/api/credentials/share/en-in/ASHUTOSHSUROTHIA-7063/D4DE485728D701D8?sharingId=9F73E5313B0D5AB7) |
+
+---
+
+### `// awards & education`
+
+- **First place**, TCS Secure Coding Challenge · TCS · 2025
+- **Third place**, Agent to Model Tuning and Training
+- **Winner**, NPCI Hackathon 2026 · **Third place**, Pune Verse Hackathon
+- **Bachelor of Engineering** — Padmashree Dr. D. Y. Patil Institute of Technology · Pune, India · 2022 · `CGPA: 7.97 / 10`
+
+---
+
+### `// github.stats`
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=surothia007&show_icons=true&bg_color=10132a&title_color=f5a623&icon_color=4ecdc4&text_color=a6acd6&border_color=2b3160&hide_border=false" alt="GitHub Stats" height="165" />
+  <img src="https://nirzak-streak-stats.vercel.app/?user=surothia007&background=10132a&stroke=2b3160&ring=4ecdc4&fire=f5a623&currStreakNum=f1f0ec&sideNums=f1f0ec&currStreakLabel=4ecdc4&sideLabels=a6acd6&dates=8e95c2&border=2b3160" alt="GitHub Streak" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=surothia007&layout=compact&bg_color=10132a&title_color=f5a623&text_color=a6acd6&border_color=2b3160&hide_border=false" alt="Top Languages" height="150" />
+</p>
+
+---
+
+<p align="center">
+  <sub>Explore the full interactive portfolio → <a href="https://surothia007.github.io/portfolio/">surothia007.github.io/portfolio</a></sub>
+</p>
