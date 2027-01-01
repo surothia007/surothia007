@@ -69,19 +69,6 @@
 
 ---
 
-### `// github.stats`
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=surothia007&show_icons=true&bg_color=10132a&title_color=f5a623&icon_color=4ecdc4&text_color=a6acd6&border_color=2b3160&hide_border=false" alt="GitHub Stats" height="165" />
-  <img src="https://nirzak-streak-stats.vercel.app/?user=surothia007&background=10132a&stroke=2b3160&ring=4ecdc4&fire=f5a623&currStreakNum=f1f0ec&sideNums=f1f0ec&currStreakLabel=4ecdc4&sideLabels=a6acd6&dates=8e95c2&border=2b3160" alt="GitHub Streak" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=surothia007&layout=compact&bg_color=10132a&title_color=f5a623&text_color=a6acd6&border_color=2b3160&hide_border=false" alt="Top Languages" height="150" />
-</p>
-
----
-
 <p align="center">
   <sub>Explore the full interactive portfolio → <a href="https://surothia007.github.io/portfolio/">surothia007.github.io/portfolio</a></sub>
 </p>
